@@ -12,6 +12,10 @@ test_trajectories:
 
 https://github.com/user-attachments/assets/521c4d07-8086-47da-9637-84a6cab555ab
 
+test_trajectories_dual_arm:
+
+https://github.com/user-attachments/assets/d1d92865-e3a9-4314-84a0-df1ee14b39f4
+
 test_multiple_continuous_trajectories:
 
 https://github.com/user-attachments/assets/29d44aec-1572-4c46-9f77-c716e0f37897
