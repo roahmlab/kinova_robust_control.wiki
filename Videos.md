@@ -12,7 +12,7 @@ test_trajectories:
 
 https://github.com/user-attachments/assets/521c4d07-8086-47da-9637-84a6cab555ab
 
-test_multiple_trajectories:
+test_multiple_continuous_trajectories:
 
 https://github.com/user-attachments/assets/29d44aec-1572-4c46-9f77-c716e0f37897
 
